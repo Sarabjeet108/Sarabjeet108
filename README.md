@@ -19,7 +19,7 @@ Machine Learning · NLP · AI Systems · Software Engineering
 
 I write about things I'm learning, building, researching, and occasionally thinking about.
 
-[Personal website]()
+[Personal website](https://sarabjeet.ssodhi.workers.dev/)
 
 ### Elsewhere
 [Email](mailto:harrysodhi1000@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sarabjeet-sodhi/) · [Twitter](https://x.com/lapseReversal)  · [LeetCode](https://leetcode.com/harrysodhi1000/) · [Codeforces](https://codeforces.com/profile/lapseReversal)
